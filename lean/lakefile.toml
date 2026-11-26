@@ -1,0 +1,6 @@
+name = "GrhLinearWindow"
+version = "1.0.0"
+defaultTargets = ["GrhLinearWindow"]
+
+[[lean_lib]]
+name = "GrhLinearWindow"

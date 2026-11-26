@@ -1,0 +1,87 @@
+{
+  "protocol": "GRH-LINEAR-WINDOW-1.0",
+  "count": 16,
+  "certificates": [
+    {
+      "id": "C01",
+      "title": "Exact zero-float rational brackets for e, 3e, ln(2), ln(3) and Pade/HH inequalities",
+      "sha256": "ec622a10e3ca5490c1e4c8431e56611f34a221b7b03e1fb649271b08e3c3809a"
+    },
+    {
+      "id": "C02",
+      "title": "Theorem A certified linear window [t, 16.6*t] at sigma=3, R=3.5 (vs grh-lean [t, t^2])",
+      "sha256": "135636d5faa1a74fcbe94460dc5c1afe6c2380db2d41f89fa274985d7048ccaf"
+    },
+    {
+      "id": "C03",
+      "title": "Theorem A certified linear window [t, 71*t] at sigma=3, R=3.1 (vs grh-lean [t, t^2])",
+      "sha256": "78ee3577f54f204ff42c2978aad4ad9d22afd1ac7d21a4c07dfaa5227fe2ae98"
+    },
+    {
+      "id": "C04",
+      "title": "Theorem A certified linear window [t, 678*t] at sigma=3, R=3.01 (~44x shorter at grh-lean threshold)",
+      "sha256": "3005707c2d232a622768e3892d301305500205dbf9db1d1e7ab5c80712e83a07"
+    },
+    {
+      "id": "C05",
+      "title": "Theorem B variable-shift collapse inside open strip delta0=1/2 (R=sigma+0.499): lam = 7.9 -> 5.4 -> 4.68 -> 4.35 (LB = 4.0)",
+      "sha256": "65c7547d841b5dbc67937618bc3aaab90a233f6a58e1213d648d10f0243cfe2c"
+    },
+    {
+      "id": "C06",
+      "title": "Theorem B variable-shift collapse inside open strip delta0=1/10 (R=sigma+0.099): lam = 26.0 -> 22.2 (LB = 20.0)",
+      "sha256": "ae87760066f31bf997956a90eba86f328fa14eace39e4c0c1310cea2c431c730"
+    },
+    {
+      "id": "C07",
+      "title": "Theorem B deep-strip collapse inside open strip delta0=2 (R=sigma+1.999): lam = 1.45 -> 1.20 (LB = 1.0)",
+      "sha256": "1c9f3f5c9f3028650e54b6788454afbe0af52a96537c7ede802498b791b79b74"
+    },
+    {
+      "id": "C08",
+      "title": "Theorem B exact left-barrier optimum rho* = 3e at sigma=3, S=2 (strictly beats all rational rho)",
+      "sha256": "dbd233b7b458acb515d273f088feb008f13aba6f3a3b45458564dc3c768085d4"
+    },
+    {
+      "id": "C09",
+      "title": "Theorem B exact right-barrier saddle brackets & strict improvement over beta=1 (sigma=3,4,10)",
+      "sha256": "611a63068ffdb8c0d17b0a661ea05fe221e0b5aee27d6fa5c34f848656ba2c31"
+    },
+    {
+      "id": "C10",
+      "title": "Theorem B exact sharp phase-boundary counterexample E=0, E'=-exp(-delta0*v) for all (alpha,gamma,delta0)",
+      "sha256": "9c79715c3bdd135460268347ce070d5c2f0add9ad75ea105f98b3bdb20c7c896"
+    },
+    {
+      "id": "C11",
+      "title": "Theorem B general (alpha,gamma) achievability inside open strip delta0=1/2 (LB = 6.0 and 4.0)",
+      "sha256": "285c8361590ba77188f8c948ac9bed8e75c5a091f8730dc300da2fbe615c8dcf"
+    },
+    {
+      "id": "C12",
+      "title": "Theorem C1 exact star_inequality sharpening: 25*(log b)*B vs (log b)^2*B (full log b recovery)",
+      "sha256": "e2f59ae0ca021ce3b58523763f40c9e4cfd86c5fd3cc23e6ac28052aeacacb61"
+    },
+    {
+      "id": "C13",
+      "title": "Theorem C2 exact primeError exponent sharpening: x^{8*eps - 1/2} -> x^{(5+delta)*eps - 1/2}",
+      "sha256": "1d35b96a5717d89bf9e3f162579b76a59533cb178cec541f99b0292d0531f4a0"
+    },
+    {
+      "id": "C14",
+      "title": "Theorem C3 exact New.grh divisor LP optimality: proving 51 is bottlenecked by 100*log log b <= log x",
+      "sha256": "d08b443febf238bbb35329d4475e58cbfe521d5d98bf0ed65048e8e714c5d42a"
+    },
+    {
+      "id": "C15",
+      "title": "Exact second-scale collapse: log x1 drops from (10^6 log x)^2 to 16.6 * 10^6 log x",
+      "sha256": "452bfe348f8fc9962d1255300ba114290a77ed15da6cb6dedcc37f8ed3d9109e"
+    },
+    {
+      "id": "C16",
+      "title": "Exact lsernau/grh-lean source correspondence ledger (OneSidedCriterion, Main, AdmissibleData, DataExist)",
+      "sha256": "5251b0e17c865dd1a7195151e1e1566f3bb54c7916eb72097456d73d7d291f88"
+    }
+  ],
+  "manifest_sha256": "843a0bbc7f1ee373e8747fdb29e8b6421ed643fbeb28f2189eaf29cf8c3cf646"
+}

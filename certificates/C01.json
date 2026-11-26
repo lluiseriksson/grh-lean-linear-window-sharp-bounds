@@ -1,0 +1,14 @@
+{
+  "protocol": "GRH-LINEAR-WINDOW-1.0",
+  "certificate_id": "C01",
+  "title": "Exact zero-float rational brackets for e, 3e, ln(2), ln(3) and Pade/HH inequalities",
+  "data": {
+    "e_lo_dec": "2.718281828459",
+    "e_hi_dec": "2.718281828459",
+    "three_e_lo_dec": "8.1548454853",
+    "ln2_lo_dec": "0.693147180559",
+    "ln3_lo_dec": "1.098612288668"
+  },
+  "verified": true,
+  "sha256": "ec622a10e3ca5490c1e4c8431e56611f34a221b7b03e1fb649271b08e3c3809a"
+}

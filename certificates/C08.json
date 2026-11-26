@@ -1,0 +1,20 @@
+{
+  "protocol": "GRH-LINEAR-WINDOW-1.0",
+  "certificate_id": "C08",
+  "title": "Theorem B exact left-barrier optimum rho* = 3e at sigma=3, S=2 (strictly beats all rational rho)",
+  "data": {
+    "rho_star_lo": "8.15484548",
+    "rho_star_hi": "8.15484548",
+    "sample_lower_bounds": {
+      "4": "13.904237",
+      "6": "8.656170",
+      "8": "8.156363",
+      "163/20": "8.154846",
+      "204/25": "8.154847",
+      "10": "8.305835",
+      "15": "9.320024"
+    }
+  },
+  "verified": true,
+  "sha256": "dbd233b7b458acb515d273f088feb008f13aba6f3a3b45458564dc3c768085d4"
+}

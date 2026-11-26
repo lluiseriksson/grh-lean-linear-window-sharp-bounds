@@ -1,0 +1,21 @@
+{
+  "paper_number": 100,
+  "paper_id": "paper100-grh-lean-linear-window-sharp-bounds",
+  "title": "Linear-Window Collapse, Exact Phase Transitions, and Scale-Exponent Sharpening for the Formalized Generalized Riemann Hypothesis (lsernau/grh-lean)",
+  "authors": ["Lluis Eriksson"],
+  "primary_subject": "Number Theory",
+  "subjects": ["Number Theory", "Analysis", "Logic"],
+  "keywords": [
+    "Generalized Riemann Hypothesis",
+    "grh-lean",
+    "one-sided prime bounds",
+    "Laplace transform",
+    "linear window phase transition",
+    "Lean 4"
+  ],
+  "target_reference": "https://github.com/lsernau/grh-lean",
+  "repo_url": "https://github.com/lluiseriksson/grh-lean-linear-window-sharp-bounds",
+  "license_manuscript": "CC-BY-4.0",
+  "license_code": "MIT",
+  "protocol": "GRH-LINEAR-WINDOW-1.0"
+}

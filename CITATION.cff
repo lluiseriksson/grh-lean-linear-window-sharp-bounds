@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this manuscript, Lean 4 formalization, or verification suite, please cite it as below."
+title: "Linear-Window Collapse, Exact Phase Transitions, and Scale-Exponent Sharpening for the Formalized Generalized Riemann Hypothesis (lsernau/grh-lean)"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluis"
+date-released: "2026-11-26"
+version: "1.0.0"
+license: "MIT"
+repository-code: "https://github.com/lluiseriksson/grh-lean-linear-window-sharp-bounds"
+keywords:
+  - Generalized Riemann Hypothesis
+  - Lean 4
+  - one-sided prime bounds
+  - Laplace transform
+  - variational optimization
+  - formal verification

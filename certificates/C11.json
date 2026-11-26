@@ -1,0 +1,35 @@
+{
+  "protocol": "GRH-LINEAR-WINDOW-1.0",
+  "certificate_id": "C11",
+  "title": "Theorem B general (alpha,gamma) achievability inside open strip delta0=1/2 (LB = 6.0 and 4.0)",
+  "data": {
+    "case_2_1_LB_6": {
+      "sigma": "200",
+      "R": "200499/1000",
+      "rho": "246",
+      "beta": "180",
+      "kappa": "1230",
+      "lambda": "7",
+      "eta": "1/20",
+      "m1_dec": "0.015027",
+      "m2_dec": "204.577428",
+      "m3_dec": "0.356565",
+      "t0_certified_int": 426
+    },
+    "case_half_3half_LB_4": {
+      "sigma": "200",
+      "R": "200499/1000",
+      "rho": "237",
+      "beta": "180",
+      "kappa": "824",
+      "lambda": "117/25",
+      "eta": "1/20",
+      "m1_dec": "0.003319",
+      "m2_dec": "99.818046",
+      "m3_dec": "0.052935",
+      "t0_certified_int": 1928
+    }
+  },
+  "verified": true,
+  "sha256": "285c8361590ba77188f8c948ac9bed8e75c5a091f8730dc300da2fbe615c8dcf"
+}

@@ -1,0 +1,40 @@
+{
+  "protocol": "GRH-LINEAR-WINDOW-1.0",
+  "certificate_id": "C15",
+  "title": "Exact second-scale collapse: log x1 drops from (10^6 log x)^2 to 16.6 * 10^6 log x",
+  "data": {
+    "lambda_certified": "16.6",
+    "rows": [
+      {
+        "log_x": 10,
+        "t": 10000000,
+        "grh_lean_log_x1_max_exp10": 14,
+        "our_log_x1_max": 166000000,
+        "log_x1_reduction_factor": "602409.6"
+      },
+      {
+        "log_x": 100,
+        "t": 100000000,
+        "grh_lean_log_x1_max_exp10": 16,
+        "our_log_x1_max": 1660000000,
+        "log_x1_reduction_factor": "6024096.3"
+      },
+      {
+        "log_x": 1000,
+        "t": 1000000000,
+        "grh_lean_log_x1_max_exp10": 18,
+        "our_log_x1_max": 16600000000,
+        "log_x1_reduction_factor": "60240963.8"
+      },
+      {
+        "log_x": 1000000,
+        "t": 1000000000000,
+        "grh_lean_log_x1_max_exp10": 24,
+        "our_log_x1_max": 16600000000000,
+        "log_x1_reduction_factor": "60240963855.4"
+      }
+    ]
+  },
+  "verified": true,
+  "sha256": "452bfe348f8fc9962d1255300ba114290a77ed15da6cb6dedcc37f8ed3d9109e"
+}

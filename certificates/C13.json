@@ -1,0 +1,35 @@
+{
+  "protocol": "GRH-LINEAR-WINDOW-1.0",
+  "certificate_id": "C13",
+  "title": "Theorem C2 exact primeError exponent sharpening: x^{8*eps - 1/2} -> x^{(5+delta)*eps - 1/2}",
+  "data": {
+    "rows": [
+      {
+        "eps": "1/101",
+        "grh_lean_exp": "-0.420792",
+        "our_exp_501": "-0.450396",
+        "saving_dec": "0.029603"
+      },
+      {
+        "eps": "1/102",
+        "grh_lean_exp": "-0.421568",
+        "our_exp_501": "-0.450882",
+        "saving_dec": "0.029313"
+      },
+      {
+        "eps": "1/200",
+        "grh_lean_exp": "-0.460000",
+        "our_exp_501": "-0.474950",
+        "saving_dec": "0.014950"
+      },
+      {
+        "eps": "1/1000",
+        "grh_lean_exp": "-0.492000",
+        "our_exp_501": "-0.494990",
+        "saving_dec": "0.002990"
+      }
+    ]
+  },
+  "verified": true,
+  "sha256": "1d35b96a5717d89bf9e3f162579b76a59533cb178cec541f99b0292d0531f4a0"
+}

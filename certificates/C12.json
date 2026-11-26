@@ -1,0 +1,43 @@
+{
+  "protocol": "GRH-LINEAR-WINDOW-1.0",
+  "certificate_id": "C12",
+  "title": "Theorem C1 exact star_inequality sharpening: 25*(log b)*B vs (log b)^2*B (full log b recovery)",
+  "data": {
+    "exact_leading_constant": 24,
+    "certified_upper_constant": 25,
+    "rows": [
+      {
+        "log_b": 26,
+        "our_coeff_of_logB_B": 25,
+        "improvement_factor": "1.04",
+        "grh_lean_coeff_of_logB_B": 26
+      },
+      {
+        "log_b": 50,
+        "our_coeff_of_logB_B": 25,
+        "improvement_factor": "2.00",
+        "grh_lean_coeff_of_logB_B": 50
+      },
+      {
+        "log_b": 100,
+        "our_coeff_of_logB_B": 25,
+        "improvement_factor": "4.00",
+        "grh_lean_coeff_of_logB_B": 100
+      },
+      {
+        "log_b": 10000,
+        "our_coeff_of_logB_B": 25,
+        "improvement_factor": "400.00",
+        "grh_lean_coeff_of_logB_B": 10000
+      },
+      {
+        "log_b": 1000000,
+        "our_coeff_of_logB_B": 25,
+        "improvement_factor": "40000.00",
+        "grh_lean_coeff_of_logB_B": 1000000
+      }
+    ]
+  },
+  "verified": true,
+  "sha256": "e2f59ae0ca021ce3b58523763f40c9e4cfd86c5fd3cc23e6ac28052aeacacb61"
+}

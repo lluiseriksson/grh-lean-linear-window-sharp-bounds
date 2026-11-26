@@ -1,0 +1,20 @@
+{
+  "protocol": "GRH-LINEAR-WINDOW-1.0",
+  "certificate_id": "C02",
+  "title": "Theorem A certified linear window [t, 16.6*t] at sigma=3, R=3.5 (vs grh-lean [t, t^2])",
+  "data": {
+    "sigma": "3",
+    "R": "7/2",
+    "rho": "204/25",
+    "beta": "81/100",
+    "kappa": "67/5",
+    "lambda": "83/5",
+    "eta": "1/20",
+    "m1_dec": "0.015619",
+    "m2_dec": "5.198467",
+    "m3_dec": "0.158933",
+    "t0_certified_int": 381
+  },
+  "verified": true,
+  "sha256": "135636d5faa1a74fcbe94460dc5c1afe6c2380db2d41f89fa274985d7048ccaf"
+}

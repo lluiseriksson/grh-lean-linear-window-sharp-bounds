@@ -1,0 +1,22 @@
+{
+  "protocol": "GRH-LINEAR-WINDOW-1.0",
+  "certificate_id": "C04",
+  "title": "Theorem A certified linear window [t, 678*t] at sigma=3, R=3.01 (~44x shorter at grh-lean threshold)",
+  "data": {
+    "sigma": "3",
+    "R": "301/100",
+    "rho": "204/25",
+    "beta": "91/100",
+    "kappa": "617",
+    "lambda": "678",
+    "eta": "1/20",
+    "m1_dec": "0.003246",
+    "m2_dec": "609.179870",
+    "m3_dec": "0.936528",
+    "t0_certified_int": 677,
+    "grh_lean_t0_lower_bound": "29749.47",
+    "shortening_factor_at_grh_t0": "43.87"
+  },
+  "verified": true,
+  "sha256": "3005707c2d232a622768e3892d301305500205dbf9db1d1e7ab5c80712e83a07"
+}

@@ -1,0 +1,27 @@
+{
+  "protocol": "GRH-LINEAR-WINDOW-1.0",
+  "certificate_id": "C09",
+  "title": "Theorem B exact right-barrier saddle brackets & strict improvement over beta=1 (sigma=3,4,10)",
+  "data": {
+    "sigma=3": {
+      "beta_star_lo": "0.913728",
+      "beta_star_hi": "0.913728",
+      "C_right_opt_hi": "1.094417",
+      "C_right_beta1_lo": "1.098612"
+    },
+    "sigma=4": {
+      "beta_star_lo": "1.529614",
+      "beta_star_hi": "1.529614",
+      "C_right_opt_hi": "0.653759",
+      "C_right_beta1_lo": "0.693147"
+    },
+    "sigma=10": {
+      "beta_star_lo": "5.875396",
+      "beta_star_hi": "5.875396",
+      "C_right_opt_hi": "0.170201",
+      "C_right_beta1_lo": "0.287823"
+    }
+  },
+  "verified": true,
+  "sha256": "611a63068ffdb8c0d17b0a661ea05fe221e0b5aee27d6fa5c34f848656ba2c31"
+}

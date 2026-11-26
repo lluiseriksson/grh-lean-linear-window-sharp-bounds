@@ -1,0 +1,59 @@
+{
+  "protocol": "GRH-LINEAR-WINDOW-1.0",
+  "certificate_id": "C14",
+  "title": "Theorem C3 exact New.grh divisor LP optimality: proving 51 is bottlenecked by 100*log log b <= log x",
+  "data": {
+    "rows": [
+      {
+        "M_scale": 100,
+        "c_rem": 8,
+        "D_cand": 51,
+        "D_min": 51,
+        "is_minimal": true,
+        "bottleneck": "scale_M"
+      },
+      {
+        "M_scale": 100,
+        "c_rem": 6,
+        "D_cand": 51,
+        "D_min": 51,
+        "is_minimal": true,
+        "bottleneck": "scale_M"
+      },
+      {
+        "M_scale": 50,
+        "c_rem": 6,
+        "D_cand": 26,
+        "D_min": 26,
+        "is_minimal": true,
+        "bottleneck": "scale_M"
+      },
+      {
+        "M_scale": 20,
+        "c_rem": 6,
+        "D_cand": 11,
+        "D_min": 11,
+        "is_minimal": true,
+        "bottleneck": "scale_M"
+      },
+      {
+        "M_scale": 12,
+        "c_rem": 6,
+        "D_cand": 7,
+        "D_min": 7,
+        "is_minimal": true,
+        "bottleneck": "tie"
+      },
+      {
+        "M_scale": 10,
+        "c_rem": 6,
+        "D_cand": 7,
+        "D_min": 7,
+        "is_minimal": true,
+        "bottleneck": "prime_error_c"
+      }
+    ]
+  },
+  "verified": true,
+  "sha256": "d08b443febf238bbb35329d4475e58cbfe521d5d98bf0ed65048e8e714c5d42a"
+}

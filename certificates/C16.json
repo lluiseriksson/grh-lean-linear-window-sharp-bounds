@@ -1,0 +1,19 @@
+{
+  "protocol": "GRH-LINEAR-WINDOW-1.0",
+  "certificate_id": "C16",
+  "title": "Exact lsernau/grh-lean source correspondence ledger (OneSidedCriterion, Main, AdmissibleData, DataExist)",
+  "data": {
+    "repo": "https://github.com/lsernau/grh-lean",
+    "OneSidedCriterion_window_line": 73,
+    "OneSidedCriterion_k_formula": "ceil(t^2 / 9)",
+    "OneSidedCriterion_threshold": "max(9, 99 / (log R - log 3))",
+    "Main_star_inequality_line": 121,
+    "Main_primeError_rpow_line": 149,
+    "Main_grh_divisor_line": 176,
+    "Main_grh_divisor_value": 51,
+    "AdmissibleData_scale_line": 29,
+    "DataExist_quad_constraint_line": 50
+  },
+  "verified": true,
+  "sha256": "5251b0e17c865dd1a7195151e1e1566f3bb54c7916eb72097456d73d7d291f88"
+}

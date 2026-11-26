@@ -1,0 +1,46 @@
+{
+  "protocol": "GRH-LINEAR-WINDOW-1.0",
+  "certificate_id": "C10",
+  "title": "Theorem B exact sharp phase-boundary counterexample E=0, E'=-exp(-delta0*v) for all (alpha,gamma,delta0)",
+  "data": {
+    "cases": [
+      {
+        "alpha": "1",
+        "gamma": "1",
+        "delta0": "1/2",
+        "lambda_crit": "4",
+        "verified_below": "3999/1000"
+      },
+      {
+        "alpha": "1",
+        "gamma": "1",
+        "delta0": "1/10",
+        "lambda_crit": "20",
+        "verified_below": "19999/1000"
+      },
+      {
+        "alpha": "1",
+        "gamma": "1",
+        "delta0": "1/100",
+        "lambda_crit": "200",
+        "verified_below": "199999/1000"
+      },
+      {
+        "alpha": "2",
+        "gamma": "1",
+        "delta0": "1/2",
+        "lambda_crit": "6",
+        "verified_below": "5999/1000"
+      },
+      {
+        "alpha": "1/2",
+        "gamma": "3/2",
+        "delta0": "1/4",
+        "lambda_crit": "8",
+        "verified_below": "7999/1000"
+      }
+    ]
+  },
+  "verified": true,
+  "sha256": "9c79715c3bdd135460268347ce070d5c2f0add9ad75ea105f98b3bdb20c7c896"
+}

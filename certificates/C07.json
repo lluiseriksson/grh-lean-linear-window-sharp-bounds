@@ -1,0 +1,37 @@
+{
+  "protocol": "GRH-LINEAR-WINDOW-1.0",
+  "certificate_id": "C07",
+  "title": "Theorem B deep-strip collapse inside open strip delta0=2 (R=sigma+1.999): lam = 1.45 -> 1.20 (LB = 1.0)",
+  "data": {
+    "sharp_lower_bound": "1",
+    "epsilon_inset": "1/1000",
+    "sigma_200": {
+      "sigma": "200",
+      "R": "201999/1000",
+      "rho": "238",
+      "beta": "180",
+      "kappa": "239",
+      "lambda": "29/20",
+      "eta": "1/20",
+      "m1_dec": "0.326945",
+      "m2_dec": "0.524840",
+      "m3_dec": "0.318836",
+      "t0_certified_int": 381
+    },
+    "sigma_1000": {
+      "sigma": "1000",
+      "R": "1001999/1000",
+      "rho": "1082",
+      "beta": "955",
+      "kappa": "1085",
+      "lambda": "6/5",
+      "eta": "1/20",
+      "m1_dec": "0.116750",
+      "m2_dec": "0.460130",
+      "m3_dec": "0.792326",
+      "t0_certified_int": 381
+    }
+  },
+  "verified": true,
+  "sha256": "1c9f3f5c9f3028650e54b6788454afbe0af52a96537c7ede802498b791b79b74"
+}

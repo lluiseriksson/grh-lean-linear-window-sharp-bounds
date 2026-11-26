@@ -1,0 +1,37 @@
+{
+  "protocol": "GRH-LINEAR-WINDOW-1.0",
+  "certificate_id": "C06",
+  "title": "Theorem B variable-shift collapse inside open strip delta0=1/10 (R=sigma+0.099): lam = 26.0 -> 22.2 (LB = 20.0)",
+  "data": {
+    "sharp_lower_bound": "20",
+    "epsilon_inset": "1/1000",
+    "sigma_50": {
+      "sigma": "50",
+      "R": "50099/1000",
+      "rho": "69",
+      "beta": "403/10",
+      "kappa": "1038",
+      "lambda": "26",
+      "eta": "1/20",
+      "m1_dec": "0.003207",
+      "m2_dec": "312.272672",
+      "m3_dec": "0.282945",
+      "t0_certified_int": 1562
+    },
+    "sigma_500": {
+      "sigma": "500",
+      "R": "500099/1000",
+      "rho": "556",
+      "beta": "469",
+      "kappa": "10360",
+      "lambda": "111/5",
+      "eta": "1/20",
+      "m1_dec": "0.001076",
+      "m2_dec": "1040.769628",
+      "m3_dec": "0.854781",
+      "t0_certified_int": 6791
+    }
+  },
+  "verified": true,
+  "sha256": "ae87760066f31bf997956a90eba86f328fa14eace39e4c0c1310cea2c431c730"
+}

@@ -1,0 +1,63 @@
+{
+  "protocol": "GRH-LINEAR-WINDOW-1.0",
+  "certificate_id": "C05",
+  "title": "Theorem B variable-shift collapse inside open strip delta0=1/2 (R=sigma+0.499): lam = 7.9 -> 5.4 -> 4.68 -> 4.35 (LB = 4.0)",
+  "data": {
+    "sharp_lower_bound": "4",
+    "epsilon_inset": "1/1000",
+    "sigma_10": {
+      "sigma": "10",
+      "R": "10499/1000",
+      "rho": "19",
+      "beta": "28/5",
+      "kappa": "85/2",
+      "lambda": "79/10",
+      "eta": "1/20",
+      "m1_dec": "0.019534",
+      "m2_dec": "15.228790",
+      "m3_dec": "0.167713",
+      "t0_certified_int": 381
+    },
+    "sigma_50": {
+      "sigma": "50",
+      "R": "50499/1000",
+      "rho": "69",
+      "beta": "40",
+      "kappa": "207",
+      "lambda": "27/5",
+      "eta": "1/20",
+      "m1_dec": "0.005619",
+      "m2_dec": "44.621284",
+      "m3_dec": "0.359284",
+      "t0_certified_int": 892
+    },
+    "sigma_200": {
+      "sigma": "200",
+      "R": "200499/1000",
+      "rho": "237",
+      "beta": "180",
+      "kappa": "824",
+      "lambda": "117/25",
+      "eta": "1/20",
+      "m1_dec": "0.003319",
+      "m2_dec": "99.818046",
+      "m3_dec": "0.052935",
+      "t0_certified_int": 1928
+    },
+    "sigma_1000": {
+      "sigma": "1000",
+      "R": "1000499/1000",
+      "rho": "1080",
+      "beta": "955",
+      "kappa": "4112",
+      "lambda": "87/20",
+      "eta": "1/20",
+      "m1_dec": "0.001376",
+      "m2_dec": "233.413801",
+      "m3_dec": "0.017324",
+      "t0_certified_int": 5818
+    }
+  },
+  "verified": true,
+  "sha256": "65c7547d841b5dbc67937618bc3aaab90a233f6a58e1213d648d10f0243cfe2c"
+}
